@@ -2,6 +2,8 @@
 
 Lluvia urbana nocturna ASCII en **C puro** con **TrueColor (24-bit)** y paleta **Gruvbox Material** (`#282828`), sin dependencias externas ni flags.
 
+![grain](assets/preview.png)
+
 ## Qué incluye
 
 - Lluvia diagonal animada y ondas en los charcos del suelo.
